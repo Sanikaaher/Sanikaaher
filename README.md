@@ -1,6 +1,6 @@
 # Hi, I'm Sanika Aher 👋
 
-**Final-year AI & ML Engineer** from Pune, India — building production ML systems, GenAI applications, and MLOps pipelines.
+**AI & ML Engineer** from Pune, India — building production ML systems, GenAI applications, and MLOps pipelines.
 
 I care about the infrastructure that keeps ML working *after* deployment — observability, drift detection, orchestration, and reliable serving. I also build LLM-powered applications using LangChain, LangGraph, and RAG architectures.
 
